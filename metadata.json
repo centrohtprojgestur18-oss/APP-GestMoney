@@ -1,0 +1,6 @@
+{
+  "name": "GestMoney",
+  "description": "Sistema de gestão completo para pequenos negócios, empreendedores e vendedores. Funciona offline com suporte a PWA, gestão de vendas, despesas, tarefas e metas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
